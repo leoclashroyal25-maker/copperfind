@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-16",
  "sources": {
   "PR": {
-   "name": "PennyRecon (Dec 15, 2026)",
+   "name": "PennyRecon (Dec 16, 2026)",
    "url": "https://www.pennyrecon.com/"
   },
   "PPM": {
@@ -54,46 +54,46 @@
    "note": "Hot and Rising on PennyRecon. 121 reports in 29 states; last seen Dec 14."
   },
   {
+   "name": "Wireless TV Headphones in Black",
+   "sku": "1003-565-875",
+   "retail": 35.98,
+   "last": "2026-12-16",
+   "reports": 69,
+   "states": 21,
+   "status": "spreading",
+   "dept": "Other",
+   "src": [
+    "PR"
+   ],
+   "note": "Hot and Rising on PennyRecon. 69 reports in 21 states; last seen Dec 16."
+  },
+  {
    "name": "12000 Lumens/6000 Lumens Portable LED Work Light",
    "sku": "1006-374-596",
    "retail": 69.97,
-   "last": "2026-12-15",
-   "reports": 66,
+   "last": "2026-12-16",
+   "reports": 68,
    "states": 22,
    "status": "spreading",
    "dept": "Lighting",
    "src": [
     "PR"
    ],
-   "note": "Hot and Rising on PennyRecon. 66 reports in 22 states; last seen Dec 15."
-  },
-  {
-   "name": "Wireless TV Headphones in Black",
-   "sku": "1003-565-875",
-   "retail": 35.98,
-   "last": "2026-12-15",
-   "reports": 66,
-   "states": 20,
-   "status": "spreading",
-   "dept": "Other",
-   "src": [
-    "PR"
-   ],
-   "note": "Hot and Rising on PennyRecon. 66 reports in 20 states; last seen Dec 15."
+   "note": "Hot and Rising on PennyRecon. 68 reports in 22 states; last seen Dec 16."
   },
   {
    "name": "Z320R 42 in. 21.5 HP Dual Hydrostatic Gas V-Twin Zero Turn Riding Lawn Mower",
    "sku": "1008-626-687",
    "retail": 3836.99,
-   "last": "2026-12-15",
-   "reports": 46,
-   "states": 18,
+   "last": "2026-12-16",
+   "reports": 51,
+   "states": 21,
    "status": "spreading",
    "dept": "Outdoor",
    "src": [
     "PR"
    ],
-   "note": "Hot and Rising on PennyRecon. 46 reports in 18 states; last seen Dec 15."
+   "note": "Hot and Rising on PennyRecon. 51 reports in 21 states; last seen Dec 16."
   },
   {
    "name": "Hazel Heights 24 in. 3-Light Black Rustic Farmhouse Bathroom Vanity Light",
@@ -122,6 +122,20 @@
     "PR"
    ],
    "note": "Hot on PennyRecon. 11 reports in 7 states; last seen Dec 14."
+  },
+  {
+   "name": "Chelwood 13 in. Chrome Selectable LED Flush Mount",
+   "sku": "1005-768-829",
+   "retail": 45.97,
+   "last": "2026-12-16",
+   "reports": 10,
+   "states": 8,
+   "status": "spreading",
+   "dept": "Lighting",
+   "src": [
+    "PR"
+   ],
+   "note": "Hot and Rising on PennyRecon. 10 reports in 8 states; last seen Dec 16."
   },
   {
    "name": "ONE+ HP 18V Brushless Bagless Cordless Pet Mesh Filter Stick Vacuum Cleaner (Tool Only)",
@@ -278,20 +292,6 @@
    "note": "Active on PennyRecon. 9 reports in 6 states; last seen Dec 8."
   },
   {
-   "name": "Chelwood 13 in. Chrome Selectable LED Flush Mount",
-   "sku": "1005-768-829",
-   "retail": 45.97,
-   "last": "2026-12-15",
-   "reports": 8,
-   "states": 6,
-   "status": "active",
-   "dept": "Lighting",
-   "src": [
-    "PR"
-   ],
-   "note": "Hot and Rising on PennyRecon. 8 reports in 6 states; last seen Dec 15."
-  },
-  {
    "name": "Charcoal Grill Rake",
    "sku": "1002-165-889",
    "retail": 24.99,
@@ -432,20 +432,6 @@
    "note": "Active on PennyRecon. 4 reports in 3 states; last seen Dec 6."
   },
   {
-   "name": "Hedge Sweep Accessory",
-   "sku": "1012-707-432",
-   "retail": 20.97,
-   "last": "2026-12-15",
-   "reports": 3,
-   "states": 3,
-   "status": "active",
-   "dept": "Outdoor",
-   "src": [
-    "PR"
-   ],
-   "note": "Hot and Rising on PennyRecon. 3 reports in 3 states; last seen Dec 15."
-  },
-  {
    "name": "15 Amp Single Outlet GFCI Adapter, 3-Prong Grounded GFCI Adapter Plug, for Indoor Use with Auto Reset, Yellow",
    "sku": "1008-139-552",
    "retail": 16.99,
@@ -457,7 +443,7 @@
    "src": [
     "PR"
    ],
-   "note": "Hot on PennyRecon. 3 reports in 3 states; last seen Dec 13."
+   "note": "Active on PennyRecon. 3 reports in 3 states; last seen Dec 13."
   },
   {
    "name": "Home Decorators Collection Port Oxford 8.12 in. 1-Light Oil-Rubbed Chestnut Hardwired Outdoor Wall Light Lantern Sconce with No Bulb Included",
@@ -558,6 +544,20 @@
    "note": "Active on PennyRecon. 3 reports in 1 state; last seen Dec 12."
   },
   {
+   "name": "Multi-Adjustable Garden Watering Set",
+   "sku": "1008-589-516",
+   "retail": 42.98,
+   "last": "2026-12-16",
+   "reports": 2,
+   "states": 2,
+   "status": "active",
+   "dept": "Outdoor",
+   "src": [
+    "PR"
+   ],
+   "note": "Active on PennyRecon. 2 reports in 2 states; last seen Dec 16."
+  },
+  {
    "name": "15 Amp 120/277-Volt Decora LED Illuminated Rocker Single-Pole AC Quiet Switch Residential Grade Grounding, Light Almond",
    "sku": "1006-024-055",
    "retail": 10.88,
@@ -614,20 +614,6 @@
    "note": "Active on PennyRecon. 2 reports in 2 states; last seen Dec 15."
   },
   {
-   "name": "BBQ Oak Blend All-Natural Wood Grilling Pellets (20 lb. Bag)",
-   "sku": "1005-138-294",
-   "retail": 12.99,
-   "last": "2026-12-14",
-   "reports": 2,
-   "states": 2,
-   "status": "active",
-   "dept": "Outdoor",
-   "src": [
-    "PR"
-   ],
-   "note": "Active on PennyRecon. 2 reports in 2 states; last seen Dec 14."
-  },
-  {
    "name": "40 in. x 40 in. Fire Blanket",
    "sku": "1011-107-956",
    "retail": 14.27,
@@ -660,8 +646,8 @@
    "name": "Forte 1-Spray 5.5 in. Single Wall Mount Fixed Shower Head in Polished Chrome",
    "sku": "317-603",
    "retail": 49.98,
-   "last": "2026-12-14",
-   "reports": 9,
+   "last": "2026-12-16",
+   "reports": 10,
    "states": 5,
    "status": "multi",
    "dept": "Bath",
@@ -669,7 +655,7 @@
     "PR",
     "PPM"
    ],
-   "note": "Hot and Rising on PennyRecon. 9 reports in 5 states; last seen Dec 14. Also on the Dec 15 PPM list."
+   "note": "Hot and Rising on PennyRecon. 10 reports in 5 states; last seen Dec 16. Also on the Dec 15 PPM list."
   },
   {
    "name": "Medium Anti-Vibration Work Glove",
@@ -775,6 +761,20 @@
     "PPM"
    ],
    "note": "Active on PennyRecon. 4 reports in 3 states; last seen Dec 9. Also on the Dec 15 PPM list."
+  },
+  {
+   "name": "Hedge Sweep Accessory",
+   "sku": "1012-707-432",
+   "retail": 20.97,
+   "last": "2026-12-16",
+   "reports": 3,
+   "states": 4,
+   "status": "multi",
+   "dept": "Outdoor",
+   "src": [
+    "PR"
+   ],
+   "note": "Hot and Rising on PennyRecon. 3 reports in 4 states; last seen Dec 16. PennyRecon marks it as 2 independent sources, reader confirmed."
   },
   {
    "name": "Maxfit Modular 3/8 in. Drive Right Angle Attachment",
